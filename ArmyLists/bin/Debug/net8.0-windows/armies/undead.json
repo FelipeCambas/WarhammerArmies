@@ -1,0 +1,93 @@
+{
+    "Id": "undead_whfb4",
+    "Name": "No Muertos",
+    "EditionId": "WHFB4",
+    "CategoryLimits": [],
+    "AllowedMagicItemGroupIds": [ "common_whfb4", "undead_whfb4" ],
+    "Units": [
+        {
+            "Id": "skeleton_warriors",
+            "Name": "Guerreros Esqueleto",
+            "Category": "Core",
+            "BaseCost": 0,
+            "CostPerModel": 10,
+            "MinModels": 10,
+            "MaxModels": 40,
+            "Tags": [ "Infantry", "Undead" ],
+            "Notes": "Unidad básica de esqueletos",
+            "OptionGroups": [
+                {
+                    "Id": "weapons",
+                    "Name": "Armas",
+                    "SelectionMode": "Single",
+                    "Options": [
+                        {
+                            "Id": "hand_weapon",
+                            "Name": "Arma de mano",
+                            "Type": "Weapon",
+                            "Cost": 0,
+                            "PerModel": true
+                        },
+                        {
+                            "Id": "spear",
+                            "Name": "Lanza",
+                            "Type": "Weapon",
+                            "Cost": 1,
+                            "PerModel": true
+                        }
+                    ]
+                },
+                {
+                    "Id": "defence",
+                    "Name": "Defensa",
+                    "SelectionMode": "Single",
+                    "Options": [
+                        {
+                            "Id": "no_shield",
+                            "Name": "Sin escudo",
+                            "Type": "Armour",
+                            "Cost": 0,
+                            "PerModel": false
+                        },
+                        {
+                            "Id": "shield",
+                            "Name": "Escudo",
+                            "Type": "Armour",
+                            "Cost": 1,
+                            "PerModel": true
+                        }
+                    ]
+                },
+                {
+                    "Id": "command",
+                    "Name": "Grupo de mando",
+                    "SelectionMode": "Multiple",
+                    "Options": [
+                        {
+                            "Id": "musician",
+                            "Name": "Músico",
+                            "Type": "CommandGroup",
+                            "Cost": 10,
+                            "PerModel": false
+                        },
+                        {
+                            "Id": "standard",
+                            "Name": "Portaestandarte",
+                            "Type": "CommandGroup",
+                            "Cost": 10,
+                            "PerModel": false
+                        },
+                        {
+                            "Id": "champion",
+                            "Name": "Campeón",
+                            "Type": "CommandGroup",
+                            "Cost": 10,
+                            "PerModel": false
+                        }
+                    ]
+                }
+            ],
+            "Constraints": []
+        }
+    ]
+}

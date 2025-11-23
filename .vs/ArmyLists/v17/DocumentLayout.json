@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\examples\\edition_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\examples\\edition_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\examples\\undead.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\examples\\undead.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\unitdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\unitdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\armylists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\armylists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\unitconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\unitconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\optiongroupdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\optiongroupdefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\armycatalogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\armycatalogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\editionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\editionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|c:\\users\\usuario\\source\\repos\\armylists\\armylists\\modelos\\armylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13393D17-C3ED-4A79-811C-58A8E2B49FFC}|ArmyLists\\ArmyLists.csproj|solutionrelative:armylists\\modelos\\armylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitDefinition.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\UnitDefinition.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\UnitDefinition.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\UnitDefinition.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\UnitDefinition.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADgvx4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:32:18.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ArmyCatalogue.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\ArmyCatalogue.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\ArmyCatalogue.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\ArmyCatalogue.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\ArmyCatalogue.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:31:42.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditionConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\EditionConfig.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\EditionConfig.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\EditionConfig.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\EditionConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:31:13.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "undead.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\examples\\undead.json",
+              "RelativeDocumentMoniker": "ArmyLists\\examples\\undead.json",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\examples\\undead.json",
+              "RelativeToolTip": "ArmyLists\\examples\\undead.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T18:30:45.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainViewModel.cs",
+              "RelativeToolTip": "ArmyLists\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:03:27.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ArmyLists\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainWindow.xaml",
+              "RelativeToolTip": "ArmyLists\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T17:02:15.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CatalogService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\services\\CatalogService.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\services\\CatalogService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\services\\CatalogService.cs",
+              "RelativeToolTip": "ArmyLists\\services\\CatalogService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:35:32.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OptionGroupDefinition.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\OptionGroupDefinition.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\OptionGroupDefinition.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\OptionGroupDefinition.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\OptionGroupDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:32:33.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ArmyList.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\ArmyList.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\ArmyList.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\ArmyList.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\ArmyList.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:03:03.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ArmyLists\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:02:14.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitConstraint.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\UnitConstraint.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\UnitConstraint.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\UnitConstraint.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\UnitConstraint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:33:03.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Catalog.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\Catalog.cs",
+              "RelativeDocumentMoniker": "ArmyLists\\Modelos\\Catalog.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\Modelos\\Catalog.cs",
+              "RelativeToolTip": "ArmyLists\\Modelos\\Catalog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:34:38.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ArmyLists",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\ArmyLists.csproj",
+              "RelativeDocumentMoniker": "ArmyLists\\ArmyLists.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\ArmyLists.csproj",
+              "RelativeToolTip": "ArmyLists\\ArmyLists.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T18:35:19.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "edition_config.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\examples\\edition_config.json",
+              "RelativeDocumentMoniker": "ArmyLists\\examples\\edition_config.json",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\ArmyLists\\ArmyLists\\examples\\edition_config.json",
+              "RelativeToolTip": "ArmyLists\\examples\\edition_config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T18:38:55.526Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

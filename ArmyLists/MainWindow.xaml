@@ -1,0 +1,44 @@
+﻿<Window x:Class="ArmyLists.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ArmyLists"
+        mc:Ignorable="d"
+        Title="WHFB 4ª Army Builder"
+        Height="600" Width="900">
+
+    <Window.DataContext>
+        <local:MainViewModel/>
+    </Window.DataContext>
+
+    <DockPanel Margin="10">
+        <!-- Barra superior: selección de ejército -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0 0 0 10">
+            <TextBlock Text="Edición:" VerticalAlignment="Center" FontWeight="Bold"/>
+            <TextBlock Text="{Binding Edition.Name}" Margin="5,0"/>
+
+            <TextBlock Text=" | Ejército:" VerticalAlignment="Center" FontWeight="Bold" Margin="10,0,0,0"/>
+            <ComboBox ItemsSource="{Binding Armies}"
+                      SelectedItem="{Binding SelectedArmy}"
+                      DisplayMemberPath="Name"
+                      Width="200"
+                      Margin="5,0"/>
+        </StackPanel>
+
+        <!-- Lista de unidades del catálogo -->
+        <DataGrid ItemsSource="{Binding Units}"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False"
+                  IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Nombre" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Categoría" Binding="{Binding Category}" Width="100"/>
+                <DataGridTextColumn Header="Mín" Binding="{Binding MinModels}" Width="60"/>
+                <DataGridTextColumn Header="Máx" Binding="{Binding MaxModels}" Width="60"/>
+                <DataGridTextColumn Header="Base" Binding="{Binding BaseCost}" Width="80"/>
+                <DataGridTextColumn Header="Pts/mini" Binding="{Binding CostPerModel}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Window>
